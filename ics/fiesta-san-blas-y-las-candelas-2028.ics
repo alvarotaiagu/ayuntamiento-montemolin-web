@@ -4,13 +4,13 @@ PRODID:-//Ayuntamiento de Montemolín//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-san-blas-y-las-candelas-2026@montemolin.agenda
-DTSTAMP:20261231T131206Z
-DTSTART;VALUE=DATE:20260203
-DTEND;VALUE=DATE:20260204
+UID:fiesta-san-blas-y-las-candelas-2028@montemolin.agenda
+DTSTAMP:20270101T134340Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
 SUMMARY:San Blas y las Candelas
 LOCATION:2 y 3 de febrero. El 3 es fiesta local\, Montemolín
 URL:https://alvarotaiagu.github.io/ayuntamiento-montemolin-web/agenda.html#
- evento-fiesta-san-blas-y-las-candelas-2026
+ evento-fiesta-san-blas-y-las-candelas-2028
 END:VEVENT
 END:VCALENDAR

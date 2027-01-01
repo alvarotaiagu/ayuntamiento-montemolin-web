@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Montemolín//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-santa-maria-magdalena-en-pallares-2026@montemolin.agenda
-DTSTAMP:20261231T131206Z
-DTSTART;VALUE=DATE:20260722
-DTEND;VALUE=DATE:20260723
+UID:fiesta-santa-maria-magdalena-en-pallares-2028@montemolin.agenda
+DTSTAMP:20270101T134340Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
 SUMMARY:Santa María Magdalena\, en Pallares
 URL:https://alvarotaiagu.github.io/ayuntamiento-montemolin-web/agenda.html#
- evento-fiesta-santa-maria-magdalena-en-pallares-2026
+ evento-fiesta-santa-maria-magdalena-en-pallares-2028
 END:VEVENT
 END:VCALENDAR

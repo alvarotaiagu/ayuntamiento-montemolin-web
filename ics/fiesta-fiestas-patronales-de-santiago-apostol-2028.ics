@@ -4,13 +4,13 @@ PRODID:-//Ayuntamiento de Montemolín//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-fiestas-patronales-de-santiago-apostol-2026@montemolin.agenda
-DTSTAMP:20261231T131206Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
+UID:fiesta-fiestas-patronales-de-santiago-apostol-2028@montemolin.agenda
+DTSTAMP:20270101T134340Z
+DTSTART;VALUE=DATE:20280725
+DTEND;VALUE=DATE:20280726
 SUMMARY:Fiestas patronales de Santiago Apóstol
 LOCATION:En torno al 25 de julio\, Montemolín
 URL:https://alvarotaiagu.github.io/ayuntamiento-montemolin-web/agenda.html#
- evento-fiesta-fiestas-patronales-de-santiago-apostol-2026
+ evento-fiesta-fiestas-patronales-de-santiago-apostol-2028
 END:VEVENT
 END:VCALENDAR
